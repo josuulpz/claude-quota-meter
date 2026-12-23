@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claude-quota-meter"
+version = "0.1.0"
+description = "Measure Claude subscription usage (5 h and weekly windows) and gate automated tasks on it."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "josuulpz" }]
+dependencies = []
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Environment :: Console",
+]
+
+[project.scripts]
+claude-quota = "claude_quota.cli:main"
+
+[tool.setuptools]
+packages = ["claude_quota"]
