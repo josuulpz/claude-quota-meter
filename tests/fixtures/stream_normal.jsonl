@@ -1,0 +1,4 @@
+{"type": "system", "subtype": "init", "model": "claude-haiku-5-5"}
+{"type": "assistant", "message": {"role": "assistant", "content": [{"type": "text", "text": "OK"}]}}
+{"type": "rate_limit_event", "rate_limit_info": {"status": "allowed", "resetsAt": 1800003600, "rateLimitType": "five_hour", "unifiedWindows": {"five_hour": {"utilization": 0.42, "resetsAt": 1800003600, "status": "allowed"}, "seven_day": {"utilization": 0.18, "resetsAt": 1800172800, "status": "allowed"}}}}
+{"type": "result", "subtype": "success", "is_error": false, "num_turns": 1, "result": "OK", "total_cost_usd": 0.00068229, "stop_reason": "end_turn"}
