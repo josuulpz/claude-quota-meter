@@ -25,7 +25,7 @@ claude-quota gate && ./my-nightly-job.sh
 - The Claude Code CLI (`claude`), logged in with the subscription account you want to measure.
 
 ```sh
-git clone <repository-url> claude-quota-meter
+git clone https://github.com/josuulpz/claude-quota-meter.git
 cd claude-quota-meter
 pipx install .          # or: python -m venv .venv && .venv/bin/pip install .
 claude-quota --help
