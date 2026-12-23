@@ -26,7 +26,7 @@ claude-quota gate && ./mi-tarea-nocturna.sh
 - La CLI de Claude Code (`claude`), con la sesión iniciada en la cuenta de suscripción que quieres medir.
 
 ```sh
-git clone <url-del-repositorio> claude-quota-meter
+git clone https://github.com/josuulpz/claude-quota-meter.git
 cd claude-quota-meter
 pipx install .          # o: python -m venv .venv && .venv/bin/pip install .
 claude-quota --help
